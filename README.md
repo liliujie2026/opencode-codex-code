@@ -13,6 +13,8 @@ bun run agent --demo
 
 终端会显示一次 `read_file` 调用，随后打印从当前目录读取的 `package.json`。离线模式用两段固定应答模拟模型，读文件和消息回传走同一套 Agent 逻辑。
 
+首次用编辑器打开项目时，在示例目录运行 `bun install` 安装类型声明，再用 `bun check` 检查 TypeScript 源码。`tsconfig.json` 中的 `types` 会加载 Bun 和 Node.js 兼容 API 的声明。
+
 ```text
 system + user
     → assistant(tool_calls)
