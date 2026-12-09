@@ -58,10 +58,10 @@ bun run agent "读取 package.json，告诉我 agent 脚本运行了什么。"
 
 ## 版本和学习路线
 
-`main` 累积已验证的阶段。后续阶段从 `main` 开工作分支，验证后合入 `main`，用注解标签标记阶段版本。查看第一阶段的代码无需切换分支。
+`main` 累积已验证的阶段。后续阶段从 `main` 开工作分支，验证后合入 `main`，并用 `vX.Y.Z` 格式的注解标签标记版本，例如 `v0.2.0`。第一阶段的代码可以按提交查看。
 
 ```powershell
-git show stage-01:src/agent.ts
+git show ffe9fc0:src/agent.ts
 git log --oneline --decorate
 ```
 
